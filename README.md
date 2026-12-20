@@ -1,5 +1,7 @@
 # Clearview eyewear education
 
+Live site: [eyewear-discovery.netlify.app](https://eyewear-discovery.netlify.app)
+
 A tablet-first, client-only demonstration for independent optometry clinics. The goal is to help patients understand options and start informed conversations, with future evaluation of patient experience and optical capture rates.
 
 ## Local setup
