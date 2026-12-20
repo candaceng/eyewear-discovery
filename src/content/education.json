@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "work",
+      "title": "What fills your day?",
+      "hint": "Choose any that feel familiar.",
+      "options": ["Computer work", "Reading", "Driving", "Outdoors", "Hands-on work"]
+    },
+    {
+      "id": "eyewear",
+      "title": "What do you wear today?",
+      "hint": "There is no right answer.",
+      "options": [
+        "Distance glasses",
+        "Reading glasses",
+        "Multifocal glasses",
+        "No glasses"
+      ]
+    },
+    {
+      "id": "priorities",
+      "title": "What matters to you?",
+      "hint": "Choose what you would like to discuss.",
+      "options": ["Comfort", "Understanding options", "Budget", "Convenience"]
+    }
+  ],
+  "lenses": {
+    "Single vision": "One viewing distance, such as distance or reading, across the lens.",
+    "Bifocal": "Two distinct viewing zones, usually distance and near, with a visible dividing line.",
+    "Trifocal": "Three distinct zones for distance, intermediate and near tasks.",
+    "Progressive": "A gradual change from distance to near, with intermediate viewing between. Usable areas vary by design and fitting.",
+    "Office": "Task-focused designs for near and intermediate work. Distance range varies; these are not intended for driving.",
+    "Anti-fatigue": "Designs with a small change in power toward the lower lens for some near tasks. Suitability requires professional assessment."
+  }
+}

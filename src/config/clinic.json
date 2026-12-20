@@ -1,0 +1,22 @@
+{
+  "name": "Clearview",
+  "subtitle": "Demonstration clinic",
+  "brandColor": "#216358",
+  "enabledModules": ["lenses", "lifestyle", "purchase"],
+  "availableLenses": [
+    "Single vision",
+    "Bifocal",
+    "Trifocal",
+    "Progressive",
+    "Office",
+    "Anti-fatigue"
+  ],
+  "services": [
+    "Fitting consultation \u2014 demo service",
+    "Frame adjustments \u2014 demo service"
+  ],
+  "warranty": "Ask your optician about applicable warranty terms.",
+  "promotion": "No demonstration promotions.",
+  "timeBudget": 150,
+  "inactivitySeconds": 180
+}
