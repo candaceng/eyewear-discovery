@@ -33,10 +33,11 @@ export function Explore({
         </section>
       ) : (
         <div className="module-grid">
-          {recommendations.map(({ topic, reasons }, i) => (
+          {recommendations.map(({ topic, reasons }) => (
             <article className="panel" key={topic.id}>
               <span className="eyebrow">
-                0{i + 1} · {topic.seconds} SECONDS
+                {Math.max(1, Math.ceil(topic.seconds / 60))}{' '}
+                {topic.seconds > 60 ? 'MINUTES' : 'MINUTE'}
               </span>
               <h2>{topic.title}</h2>
               <p>{topic.description}</p>

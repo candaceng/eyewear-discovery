@@ -1,7 +1,7 @@
 {
-  "name": "Clearview",
-  "subtitle": "Demonstration clinic",
-  "brandColor": "#216358",
+  "name": "Invision Eyecare",
+  "subtitle": "Peterborough, Ontario",
+  "brandColor": "#245c78",
   "enabledModules": ["lenses", "lifestyle", "purchase"],
   "availableLenses": [
     "Single vision",
